@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ahu'nun Sessizliği</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(10,10,20,0.82),rgba(20,20,35,0.88)),
+    url('https://i.pinimg.com/736x/08/ff/93/08ff938a51d1ab36ebfaaa0c319626ba.jpg')
+    center/cover no-repeat fixed;
+
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 20px;
+}
+
+.container{
+    width:100%;
+    max-width:1000px;
+
+    background:rgba(15,15,25,0.55);
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    border-radius:25px;
+    padding:40px;
+
+    box-shadow:0 0 35px rgba(180,180,255,0.08);
+}
+
+h1{
+    text-align:center;
+    font-size:3rem;
+    margin-bottom:15px;
+    color:#ececff;
+
+    text-shadow:0 0 12px rgba(255,255,255,0.18);
+}
+
+.subtitle{
+    text-align:center;
+    color:#d6d6f5;
+    margin-bottom:40px;
+    font-size:1.1rem;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.box{
+    background:rgba(25,25,40,0.72);
+
+    border:1px solid rgba(255,255,255,0.06);
+
+    border-radius:22px;
+    padding:25px;
+
+    transition:0.3s;
+}
+
+.box:hover{
+    transform:translateY(-5px);
+
+    box-shadow:0 0 25px rgba(255,255,255,0.08);
+}
+
+.box h2{
+    margin-bottom:15px;
+    color:#f1f1ff;
+    font-size:1.4rem;
+}
+
+.box p{
+    line-height:1.8;
+    color:#e8e8ff;
+}
+
+.quote{
+    margin-top:35px;
+    text-align:center;
+    font-style:italic;
+    color:#cfcfff;
+    font-size:1.1rem;
+
+    border-top:1px solid rgba(255,255,255,0.08);
+
+    padding-top:20px;
+}
+
+@media(max-width:768px){
+
+    .container{
+        padding:25px;
+    }
+
+    h1{
+        font-size:2.2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Ahu'nun Sessizliği</h1>
+
+    <p class="subtitle">
+        Bazen insanın en büyük savaşı kendi evinin içinde başlar...
+    </p>
+
+    <div class="grid">
+
+        <div class="box">
+            <h2>Aile Baskısı Nedir?</h2>
+
+            <p>
+                Aile baskısı, bireyin düşünceleri, seçimleri ve hayatıyla ilgili
+                kararlarında yoğun şekilde yönlendirilmesi veya zorlanmasıdır.
+                Bu baskı; dersler, gelecek planları, arkadaş çevresi, görünüş
+                veya davranışlar üzerinden ortaya çıkabilir.
+            </p>
+        </div>
+
+        <div class="box">
+            <h2>Ahu'nun Yaşadığı</h2>
+
+            <p>
+                Ahu'nun evinde sessizlik bile huzurlu değildi.
+                Sürekli eleştirilmek, kıyaslanmak ve yeterli görülmemek onu
+                yavaşça kendi içine kapattı. Ne söylese yanlış anlaşılacağını
+                düşündüğü için çoğu zaman sustu.
+            </p>
+        </div>
+
+        <div class="box">
+            <h2>İçindeki Baskı</h2>
+
+            <p>
+                Sürekli “daha iyi olmalısın” sözlerini duymak,
+                Ahu'nun zamanla kendini yetersiz hissetmesine neden oldu.
+                Kendi kararlarını verirken bile hata yapmaktan korkmaya başladı.
+            </p>
+        </div>
+
+        <div class="box">
+            <h2>Evdeki Gerilim</h2>
+
+            <p>
+                Evdeki küçük tartışmalar bile Ahu için büyük bir baskıya dönüştü.
+                Seslerin yükselmesi, sert bakışlar ve kırıcı sözler onun
+                kendini güvende hissetmesini engelledi.
+            </p>
+        </div>
+
+        <div class="box">
+            <h2>Psikolojik Etkileri</h2>
+
+            <p>
+                Yoğun aile baskısı; kaygı, özgüven eksikliği,
+                içine kapanma ve sürekli başkalarını memnun etmeye çalışma
+                davranışlarına yol açabilir. Bazı durumlarda öfke patlamaları
+                ve mutsuzluk görülebilir.
+            </p>
+        </div>
+
+        <div class="box">
+            <h2>Sonuç</h2>
+
+            <p>
+                Sağlıklı aile ilişkileri güven ve anlayış üzerine kuruludur.
+                İnsan kendini ifade etmekten korkuyorsa,
+                o ev bazen en sessiz ama en yorucu yere dönüşebilir.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="quote">
+        “Bazı insanlar ağlamayı öğrenmez. Sadece sessizleşir.”
+    </div>
+
+</div>
+
+</body>
+</html>
